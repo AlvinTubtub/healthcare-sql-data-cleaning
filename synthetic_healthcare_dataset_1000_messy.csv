@@ -1,0 +1,1051 @@
+patient_id,age,gender,diagnosis,treatment_type,admission_date
+PT202600398,33.0,Female,Celiac Disease,Dietary Management,2024-10-06
+PT202600583,44.0,Female,Influenza,Antiviral,2025-04-10
+PT202600390,57.0,Female,Hyperthyroidism,Medication,2024-11-27
+PT202600362,60.0,Male,Lung Cancer,Chemotherapy,2024-11-20
+PT202600899,32.0,Female,Bipolar Disorder,Medication,2024-04-05
+ PT202600494 ,27.0, Male , Dengue Fever , Supportive Care , 2024-10-27 
+PT202600744,33.0,Female,Varicose Veins,Surgery,2023-10-19
+PT202600298,21.0,Female,Heat Stroke,Supportive Care,2023-08-20
+PT202600433,81.0,Male,Migraine,Medication,2025-09-30
+PT202600614,24.0,Female,Measles,Supportive Care,2026-02-26
+PT202600254,85.0,Female,Tuberculosis,Antibiotics,2025-02-01
+ PT202600903 ,27.0, Female , Gastritis , Medication , 2025-10-06 
+PT202600620,51.0,Female,Iron Deficiency,Medication,2024-10-16
+PT202600510,72.0,Female,Meningitis,Antibiotics,2025-08-20
+PT202600916,80.0,Female,Leukemia,Chemotherapy,2024-06-13
+pt202600857,13.0,male,acute bronchitis,medication,2025-03-05
+PT202600010,29.0,Male,Sepsis,Antibiotics,2025-04-23
+PT202600612,73.0,Female,Irritable Bowel Syndrome,Dietary Management,2025-12-04
+PT202600588,68.0,Male,Encephalitis,Supportive Care,2024-11-28
+PT202600368,50.0,Male,Allergic Rhinitis,Medication,2026-03-06
+PT202600187,77.0,Male,Fibromyalgia,Physical Therapy,2025-09-25
+PT202600165,12.0,Male,Sepsis,Antibiotics,2023-09-05
+PT202600421,43.0,Female,Celiac Disease,Dietary Management,2025-07-03
+PT202600473,62.0,FEMALE,COLON CANCER,CHEMOTHERAPY,2024-03-30
+PT202600415,36.0,Female,Gallstones,Surgery,2026-05-20
+PT202600035,53.0,FEMALE,ENDOMETRIOSIS,MEDICATION,2024-01-21
+ PT202600579 ,, Male , COVID-19 , Supportive Care , 2025-09-13 
+PT202600524,41.0,Female,Pulmonary Embolism,Medication,2024-03-19
+PT202600154,88.0,Female,Dehydration,IV Fluids,2025-06-03
+PT202600686,83.0,FEMALE,ALLERGIC RHINITIS,MEDICATION,2025-04-28
+PT202600865,82.0,Male,Hypoglycemia,IV Fluids,2025-10-11
+PT202600870,16.0,Female,Peptic Ulcer,Medication,2025-03-03
+PT202600467,20.0,Female,Celiac Disease,Dietary Management,2025-06-10
+ PT202600055 ,64.0, Male , Hypothyroidism , Medication , 2023-08-28 
+PT202600386,22.0,Female,Rotator Cuff Injury,Physical Therapy,2023-10-13
+PT202600654,-64.0,Male,Acute Bronchitis,Medication,2024-12-06
+PT202600687,27.0,Male,Crohn's Disease,Medication,2024-10-19
+PT202600772,73.0,Female,Insomnia,Medication,2026-04-25
+PT202600829,37.0,Male,Influenza,Antiviral,2025-09-07
+PT202600667,80.0,Female,HIV Infection,Antiretroviral Therapy,2025-08-08
+PT202600114,45.0,Male,Influenza,Antiviral,2024-10-02
+PT202600205,47.0,Female,Lymphoma,Chemotherapy,2024-12-06
+PT202600285,34.0,Female,Malnutrition,Nutritional Support,2024-01-23
+PT202600493,1.0,Female,Prostate Cancer,Radiation,2025-01-05
+PT202600197,74.0,Male,Fractured Leg,Surgery,2024-03-03
+PT202600501,-53.0,Male,Pneumonia,Antibiotics,2024-08-04
+PT202600172,79.0,Male,Varicose Veins,Surgery,2025-07-14
+PT202600737,76.0,Male,Conjunctivitis,Medication,2025-05-13
+PT202600047,72.0,Male,Coronary Artery Disease,Surgery,2023-11-12
+PT202600348,79.0,Male,Colon Cancer,Chemotherapy,2024-12-26
+pt202600936,3.0,female,pcos,medication,2025-09-14
+PT202600424,40.0,Male,Allergic Rhinitis,Medication,2024-06-08
+PT202600418,59.0,Female,Thyroid Cancer,Surgery,2025-11-01
+pt202600147,55.0,male,sepsis,antibiotics,2025-07-21
+PT202600759,38.0,Female,Hypertension,Medication,2025-08-22
+PT202600642,27.0,Male,Fibromyalgia,Physical Therapy,2024-09-30
+PT202600223,20.0,Male,Mumps,Supportive Care,2024-03-27
+PT202600592,53.0,Female,Alzheimer's Disease,Medication,2026-02-06
+PT202600286,75.0,Female,Chronic Kidney Disease,Dialysis,2026-02-11
+PT202600014,35.0,Male,Mumps,Supportive Care,2025-01-27
+PT202600668,0.0,Male,Eczema,Topical Therapy,2025-05-11
+ PT202600838 ,15.0, Female , Ectopic Pregnancy , Surgery , 2025-12-01 
+PT202600858,16.0,Female,Tuberculosis,Antibiotics,2024-04-20
+PT202600963,52.0,Male,Bipolar Disorder,Medication,2024-07-01
+PT202600890,18.0,Male,Leukemia,Chemotherapy,2025-06-05
+PT202600645,99.0,FEMALE,PNEUMONIA,ANTIBIOTICS,2025-03-09
+PT202600468,82.0,Male,Epilepsy,Medication,2024-12-31
+PT202600832,,Female,Chronic Kidney Disease,Dialysis,2024-05-28
+PT202600141,21.0,Female,Fractured Arm,Surgery,2025-07-19
+PT202600972,41.0,MALE,BIPOLAR DISORDER,MEDICATION,2024-04-11
+PT202600960,25.0,Male,Hearing Loss,Hearing Aid,2025-05-28
+PT202600005,25.0,Female,Hyperthyroidism,Medication,2025-09-10
+PT202600260,22.0,Male,Influenza,Antiviral,2026-02-16
+PT202600337,-31.0,Male,Dengue Fever,Supportive Care,2024-12-05
+pt202600100,82.0,male,conjunctivitis,medication,2025-09-11
+PT202600766,13.0,Male,Ulcerative Colitis,Medication,2024-12-15
+PT202600966,49.0,Male,Tuberculosis,Antibiotics,2025-09-30
+ PT202600622 ,70.0, Male , PCOS , Medication , 2023-09-11 
+PT202600173,56.0,Female,Chickenpox,Supportive Care,2026-04-19
+PT202600621,83.0,Male,Prostate Cancer,Radiation,2023-10-09
+PT202600990,83.0,Male,COPD,Medication,2023-08-05
+PT202600962,40.0,Male,Pancreatitis,Supportive Care,2024-08-30
+PT202600725,3.0,Female,HIV Infection,Antiretroviral Therapy,2025-06-17
+pt202600206,97.0,male,asthma,medication,2026-04-24
+PT202600098,54.0,Female,Urinary Tract Infection,Antibiotics,2024-10-22
+ pt202600738 ,58.0, female , sinusitis , antibiotics , 2024-05-11 
+PT202600059,,Male,Stroke,Surgery,2024-08-18
+PT202600841,66.0,Male,Fibromyalgia,Physical Therapy,2024-10-11
+PT202600492,72.0,Male,Measles,Supportive Care,2023-12-03
+PT202600756,,Male,Gastritis,Medication,2024-01-08
+PT202600025,35.0,Male,Kidney Stones,Surgery,2025-02-09
+PT202600171,190.0,Female,Fractured Leg,Surgery,2026-07-31
+PT202600853,21.0,Female,Atrial Fibrillation,Medication,2026-03-21
+PT202600257,23.0,Female,Tension Headache,Medication,2026-01-27
+PT202600373,20.0,Male,Sinusitis,Antibiotics,2026-01-16
+PT202600126,57.0,Female,Varicose Veins,Surgery,2026-07-08
+PT202600109,78.0,FEMALE,RHEUMATOID ARTHRITIS,MEDICATION,2025-05-08
+PT202600095,56.0,MALE,LYME DISEASE,ANTIBIOTICS,2025-10-04
+PT202600778,32.0,Male,Acne,Topical Therapy,2025-12-28
+PT202600791,930.0,Female,Parkinson's Disease,Medication,2023-11-27
+PT202600793,22.0,Male,Crohn's Disease,Medication,2024-02-17
+PT202600026,81.0,Female,Cellulitis,Antibiotics,2024-11-29
+PT202600409,58.0,Male,Influenza,Antiviral,2025-04-13
+PT202600135,3.0,Male,Tuberculosis,Antibiotics,2024-04-22
+PT202600484,52.0,Female,Asthma,Medication,2025-07-31
+PT202600061,-64.0,Female,Dengue Fever,Supportive Care,2023-08-15
+PT202600919,59.0,Male,Thyroid Cancer,Surgery,2025-07-11
+PT202600099,84.0,Female,Rotator Cuff Injury,Physical Therapy,2023-10-04
+PT202600801,67.0,Female,Psoriasis,Topical Therapy,2024-10-15
+PT202600863,20.0,Male,Malnutrition,Nutritional Support,2026-05-31
+PT202600263,62.0,MALE,KIDNEY STONES,SURGERY,2024-11-09
+PT202600076,80.0,Male,Insomnia,Medication,2024-01-03
+PT202600221,51.0,Male,Gout,Medication,2026-05-02
+PT202600658,55.0,Female,Heat Stroke,Supportive Care,2023-11-14
+PT202600169,43.0,Female,Alzheimer's Disease,Medication,2024-05-04
+PT202600743,28.0,Female,ACL Tear,Surgery,2024-04-27
+PT202600734,12.0,Female,Acne,Topical Therapy,2026-07-15
+PT202600257,23.0,Female,Tension Headache,Medication,2026-01-27
+PT202600054,40.0,Male,Tension Headache,Medication,2025-03-16
+PT202600929,25.0,Female,Crohn's Disease,Medication,2025-10-09
+PT202600657,59.0,Female,Breast Cancer,Chemotherapy,2024-06-10
+PT202600952,73.0,Male,Lymphoma,Chemotherapy,2025-06-13
+PT202600774,51.0,Male,Influenza,Antiviral,2025-11-22
+PT202600740,63.0,Male,Tuberculosis,Antibiotics,2025-12-24
+PT202600363,57.0,Female,Dehydration,IV Fluids,2025-09-21
+pt202600651,22.0,male,influenza,antiviral,2024-05-16
+ PT202600939 ,60.0, Female , Coronary Artery Disease , Surgery , 2024-08-20 
+PT202600541,52.0,Male,COPD,Medication,2025-06-24
+PT202600982,41.0,Female,Encephalitis,Supportive Care,2026-02-20
+PT202600910,,Female,Appendicitis,Surgery,2023-10-05
+PT202600004,59.0,Male,Tuberculosis,Antibiotics,2024-01-26
+PT202600529,,FEMALE,HIV INFECTION,ANTIRETROVIRAL THERAPY,2024-09-22
+PT202600264,63.0,Male,COVID-19,Supportive Care,2025-06-10
+PT202600018,50.0,FEMALE,ANEMIA,MEDICATION,2024-01-06
+PT202600027,37.0,Male,Pulmonary Embolism,Medication,2025-09-06
+pt202600795,68.0,female,allergic rhinitis,medication,2024-02-12
+PT202600376,80.0,Non-binary,Liver Cirrhosis,Medication,2023-12-20
+PT202600942,60.0,Male,Alzheimer's Disease,Medication,2024-12-08
+PT202600695,0.0,Male,GERD,Medication,2024-12-07
+PT202600380,31.0,Male,Thyroid Cancer,Surgery,2025-02-07
+PT202600729,53.0,Male,Schizophrenia,Medication,2023-12-05
+PT202600981,36.0,Female,Otitis Media,Antibiotics,2025-11-19
+PT202600855,,Female,Chronic Kidney Disease,Dialysis,2026-03-08
+PT202600535,54.0,Female,Depression,Counseling,2023-08-31
+PT202600455,42.0,Male,Iron Deficiency,Medication,2025-08-09
+PT202600700,27.0,Male,Schizophrenia,Medication,2023-12-24
+PT202600400,75.0,Female,Hearing Loss,Hearing Aid,2025-02-07
+ PT202600627 ,82.0, Female , Meniscus Tear , Surgery , 2025-03-18 
+PT202600400,75.0,Female,Hearing Loss,Hearing Aid,2025-02-07
+PT202600986,43.0,Male,Osteoporosis,Medication,2025-11-17
+ PT202600452 ,66.0, Male , Rotator Cuff Injury , Physical Therapy , 2024-12-18 
+PT202600799,49.0,Male,Allergic Rhinitis,Medication,2026-04-13
+PT202600564,83.0,Female,Hepatitis C,Antiviral,2024-03-09
+PT202600723,81.0,Female,Schizophrenia,Medication,2026-03-21
+PT202600563,32.0,Female,Coronary Artery Disease,Surgery,2025-04-04
+PT202600075,40.0,Male,Hyperlipidemia,Medication,2025-12-24
+PT202600180,34.0,Male,Breast Cancer,Chemotherapy,2023-09-27
+PT202600359,98.0,Female,Meniscus Tear,Surgery,2026-04-11
+PT202600777,33.0,Male,Food Poisoning,Supportive Care,2025-12-31
+PT202600770,33.0,Male,Asthma,Medication,2026-06-19
+ PT202600329 ,79.0, Male , Lyme Disease , Antibiotics , 2025-06-16 
+PT202600306,84.0,Male,Crohn's Disease,Medication,2025-03-08
+PT202600943,81.0,Female,Sciatica,Physical Therapy,2025-03-08
+PT202600378,40.0,Male,Cellulitis,Antibiotics,2024-08-10
+PT202600326,46.0,Male,Meniscus Tear,Surgery,2024-08-11
+PT202600504,49.0,Female,Heart Failure,Medication,2025-09-21
+PT202600499,,Female,Influenza,Antiviral,2024-09-04
+PT202600783,34.0,Female,Sepsis,Antibiotics,2023-09-20
+PT202600786,66.0,Female,Atrial Fibrillation,Medication,2024-07-26
+PT202600190,51.0,Female,Type 2 Diabetes,Medication,2025-09-20
+PT202600652,10.0,Male,Psoriasis,Topical Therapy,2024-08-08
+PT202600864,16.0,Male,Tonsillitis,Antibiotics,2024-05-24
+PT202600111,50.0,Female,Sciatica,Physical Therapy,2023-12-19
+PT202600531,,Female,Acne,Topical Therapy,2025-05-07
+PT202600624,75.0,Male,Burn Injury,Wound Care,2024-01-10
+PT202600058,29.0,Male,Hearing Loss,Hearing Aid,2026-01-10
+PT202600761,52.0,Male,Appendicitis,Surgery,2023-11-29
+PT202600573,76.0,Male,Benign Prostatic Hyperplasia,Medication,2023-11-07
+PT202600007,14.0,MALE,CHRONIC KIDNEY DISEASE,DIALYSIS,2024-08-28
+PT202600559,21.0,Female,Sepsis,Antibiotics,2024-07-12
+PT202600295,52.0,Female,Coronary Artery Disease,Surgery,2026-06-26
+PT202600139,60.0,Male,Depression,Counseling,2024-01-16
+PT202600164,85.0,Non-binary,Leukemia,Chemotherapy,2025-01-28
+PT202600852,71.0,Male,Osteoarthritis,Physical Therapy,2026-02-15
+ PT202600319 ,26.0, FEMALE , PSORIASIS , TOPICAL THERAPY , 2025-03-25 
+PT202600327,36.0,Female,Dengue Fever,Supportive Care,2023-12-25
+pt202600847,100.0,non-binary,anemia,medication,2026-07-15
+PT202600044,72.0,Male,Hyperlipidemia,Medication,2024-01-27
+PT202600938,58.0,Male,Parkinson's Disease,Medication,2026-03-15
+ PT202600064 ,38.0, Female , Prostate Cancer , Radiation , 2025-06-12 
+PT202600598,40.0,Male,Osteoarthritis,Physical Therapy,2025-12-15
+PT202600843,82.0,Male,Eczema,Topical Therapy,2024-10-21
+PT202600039,56.0,Male,Acne,Topical Therapy,2025-11-05
+PT202600787,52.0,Female,Hyperlipidemia,Medication,2026-01-20
+PT202600792,35.0,Male,Hyperlipidemia,Medication,2026-04-04
+ PT202600900 ,32.0, Male , Vitamin D Deficiency , Medication , 2023-11-26 
+PT202600995,25.0,Female,Rotator Cuff Injury,Physical Therapy,2024-12-11
+PT202600568,-88.0,Male,Acne,Topical Therapy,2024-04-12
+PT202600217,65.0,Male,Coronary Artery Disease,Surgery,2025-11-22
+PT202600271,22.0,Male,Fractured Leg,Surgery,2024-07-22
+PT202600907,-51.0,Female,Ulcerative Colitis,Medication,2025-07-26
+PT202600819,33.0,MALE,BENIGN PROSTATIC HYPERPLASIA,MEDICATION,2024-10-12
+PT202600340,28.0,Male,Skin Cancer,Surgery,2024-04-23
+PT202600697,17.0,Female,Hepatitis C,Antiviral,2023-12-07
+PT202600685,76.0,Female,Psoriasis,Topical Therapy,2026-01-07
+pt202600138,62.0,male,benign prostatic hyperplasia,medication,2023-08-11
+PT202600345,83.0,Male,Cataract,Surgery,2024-07-12
+PT202600548,14.0,Male,PCOS,Medication,2025-12-06
+PT202600307,48.0,Female,Influenza,Antiviral,2026-01-04
+PT202600186,51.0,Male,Sepsis,Antibiotics,2023-12-08
+PT202600931,63.0,Male,Iron Deficiency,Medication,2024-06-06
+ PT202600514 ,63.0, Female , Meningitis , Antibiotics , 2024-01-08 
+PT202600596,65.0,Female,Burn Injury,Wound Care,2024-11-23
+PT202600341,35.0,Female,Bipolar Disorder,Medication,2025-10-14
+PT202600897,79.0,Male,Cellulitis,Antibiotics,2026-02-26
+PT202600751,78.0,Female,Irritable Bowel Syndrome,Dietary Management,2024-09-23
+PT202600866,48.0,Female,Rheumatoid Arthritis,Medication,2026-07-11
+PT202600527,5.0,Female,Dengue Fever,Supportive Care,2026-02-09
+PT202600062,60.0,Male,Type 2 Diabetes,Medication,2026-01-02
+PT202600878,78.0,Male,Lyme Disease,Antibiotics,2024-07-27
+PT202600229,26.0,Male,Deep Vein Thrombosis,Medication,2024-09-18
+PT202600315,53.0,Female,ACL Tear,Surgery,2026-02-21
+ PT202600715 ,56.0, Female , Alzheimer's Disease , Medication , 2023-12-08 
+ PT202600602 ,25.0, Male , Asthma , Medication , 2026-05-13 
+PT202600519,56.0,Female,Celiac Disease,Dietary Management,2025-03-24
+PT202600552,18.0,Female,Thyroid Cancer,Surgery,2026-04-15
+PT202600603,77.0,Female,Migraine,Medication,2023-10-11
+PT202600917,61.0,Male,Depression,Counseling,2025-11-01
+ PT202600591 ,38.0, Female , Cataract , Surgery , 2025-09-26 
+PT202600245,31.0,Male,Parkinson's Disease,Medication,2024-10-31
+PT202600515,,Female,Chronic Kidney Disease,Dialysis,2024-09-21
+PT202600717,46.0,Female,Acute Bronchitis,Medication,2026-04-24
+PT202600967,70.0,Male,Tonsillitis,Antibiotics,2025-10-31
+PT202600868,59.0,Female,Sepsis,Antibiotics,2026-02-09
+PT202600110,52.0,Male,Eczema,Topical Therapy,2024-05-28
+PT202600511,33.0,Male,Ectopic Pregnancy,Surgery,2025-01-30
+PT202600670,24.0,Male,Vitamin D Deficiency,Medication,2024-10-09
+PT202600849,45.0,Male,COVID-19,Supportive Care,2025-12-13
+PT202600922,34.0,Male,Alzheimer's Disease,Medication,2025-03-01
+PT202600708,69.0,Male,Anemia,Medication,2026-02-23
+ PT202600543 ,29.0, Female , Hepatitis C , Antiviral , 2025-07-16 
+PT202600233,36.0,Male,Appendicitis,Surgery,2026-06-11
+PT202600420,73.0,Female,Crohn's Disease,Medication,2026-07-05
+PT202600965,31.0,FEMALE,SEPSIS,ANTIBIOTICS,2025-04-07
+PT202600149,61.0,FEMALE,PARKINSON'S DISEASE,MEDICATION,2026-04-15
+PT202600726,54.0,Male,Migraine,Medication,2024-07-25
+PT202600692,,MALE,CROHN'S DISEASE,MEDICATION,2025-07-09
+PT202600485,81.0,Male,Chronic Kidney Disease,Dialysis,2025-07-05
+PT202600159,16.0,Female,Conjunctivitis,Medication,2025-02-04
+PT202600656,51.0,Male,Skin Cancer,Surgery,2023-08-22
+PT202600309,57.0,Male,Prostate Cancer,Radiation,2024-02-19
+PT202600672,21.0,Female,Burn Injury,Wound Care,2026-03-07
+PT202600809,79.0,Male,Influenza,Antiviral,2023-12-08
+ PT202600024 ,59.0, Female , Ectopic Pregnancy , Surgery , 2024-09-05 
+PT202600750,67.0,Male,Ectopic Pregnancy,Surgery,2025-05-02
+PT202600129,,Female,Gallstones,Surgery,2023-11-16
+ PT202600320 ,19.0, Male , Lyme Disease , Antibiotics , 2024-08-10 
+PT202600317,17.0,Male,Conjunctivitis,Medication,2025-11-26
+PT202600431,38.0,Female,Rotator Cuff Injury,Physical Therapy,2026-02-16
+PT202600532,54.0,Female,Otitis Media,Antibiotics,2023-10-13
+PT202600616,,Female,Schizophrenia,Medication,2025-12-09
+PT202600250,4.0,Female,Meningitis,Antibiotics,2024-08-12
+PT202600669,25.0,Male,Asthma,Medication,2025-06-16
+PT202600016,75.0,Male,Leukemia,Chemotherapy,2026-03-20
+PT202600160,15.0,Female,Peptic Ulcer,Medication,2024-12-19
+PT202600458,19.0,MALE,ALZHEIMER'S DISEASE,MEDICATION,2023-12-07
+PT202600049,6.0,Male,Insomnia,Medication,2024-01-14
+ PT202600821 ,46.0, Female , Skin Cancer , Surgery , 2024-01-18 
+PT202600483,11.0,Male,Type 2 Diabetes,Medication,2024-12-23
+PT202600779,37.0,Female,Psoriasis,Topical Therapy,2023-08-27
+PT202600839,4.0,FEMALE,INSOMNIA,MEDICATION,2025-11-09
+ PT202600108 ,55.0, Male , ACL Tear , Surgery , 2024-08-12 
+PT202600351,29.0,Female,Endometriosis,Medication,2024-12-16
+PT202600128,79.0,Female,Pulmonary Embolism,Medication,2024-02-23
+pt202600463,37.0,male,mumps,supportive care,2024-06-21
+PT202600397,57.0,Female,Benign Prostatic Hyperplasia,Medication,2023-12-11
+PT202600238,81.0,Male,Encephalitis,Supportive Care,2026-05-31
+PT202600168,31.0,Female,Back Pain,Physical Therapy,2024-09-26
+PT202600923,78.0,Female,Colon Cancer,Chemotherapy,2025-01-15
+PT202600453,83.0,MALE,LEUKEMIA,CHEMOTHERAPY,2024-10-15
+PT202600081,19.0,Male,Acute Bronchitis,Medication,2024-10-29
+PT202600505,48.0,Male,Celiac Disease,Dietary Management,2026-07-23
+PT202600992,51.0,Male,Cataract,Surgery,2024-11-19
+ PT202600948 ,41.0, Male , Chickenpox , Supportive Care , 2026-01-24 
+ PT202600031 ,29.0, Female , Encephalitis , Supportive Care , 2023-08-08 
+PT202600243,68.0,FEMALE,ATRIAL FIBRILLATION,MEDICATION,2025-05-19
+PT202600937,97.0,Male,Coronary Artery Disease,Surgery,2024-05-15
+PT202600748,44.0,Female,Endometriosis,Medication,2025-07-28
+PT202600325,76.0,Male,Anxiety Disorder,Counseling,2026-01-02
+PT202600940,93.0,Male,Depression,Counseling,2025-06-30
+PT202600768,95.0,Non-binary,Ectopic Pregnancy,Surgery,2023-11-03
+PT202600713,,Female,Kidney Stones,Surgery,2026-01-09
+PT202600028,85.0,Female,Dengue Fever,Supportive Care,2023-11-06
+PT202600358,47.0,Male,Sinusitis,Antibiotics,2025-07-26
+PT202600123,71.0,Male,Epilepsy,Medication,2025-03-23
+PT202600873,41.0,MALE,OSTEOARTHRITIS,PHYSICAL THERAPY,2023-11-09
+PT202600946,14.0,Male,Allergic Rhinitis,Medication,2025-05-08
+PT202600446,59.0,Male,Rheumatoid Arthritis,Medication,2024-06-17
+PT202600875,53.0,Male,Liver Cirrhosis,Medication,2024-11-14
+PT202600569,89.0,Female,Migraine,Medication,2025-11-04
+pt202600887,3.0,female,cellulitis,antibiotics,2025-08-28
+pt202600072,31.0,male,ectopic pregnancy,surgery,2024-04-22
+PT202600272,31.0,Male,Coronary Artery Disease,Surgery,2024-05-04
+PT202600352,70.0,Female,Rheumatoid Arthritis,Medication,2023-09-26
+PT202600983,14.0,Male,Hepatitis C,Antiviral,2023-12-07
+ PT202600278 ,83.0, Male , Sinusitis , Antibiotics , 2024-10-10 
+PT202600856,26.0,Male,Irritable Bowel Syndrome,Dietary Management,2024-09-22
+PT202600918,39.0,Female,Lung Cancer,Chemotherapy,2026-02-12
+PT202600447,47.0,MALE,LEUKEMIA,CHEMOTHERAPY,2025-07-12
+PT202600464,27.0,Female,PCOS,Medication,2025-07-13
+pt202600749,15.0,female,osteoarthritis,physical therapy,2025-07-24
+PT202600148,55.0,Male,Influenza,Antiviral,2026-03-22
+ PT202600300 ,24.0, Female , GERD , Medication , 2025-08-28 
+PT202600419,37.0,Female,Cellulitis,Antibiotics,2024-09-24
+ PT202600412 ,55.0, Male , Alzheimer's Disease , Medication , 2025-06-20 
+PT202600977,61.0,Male,Dementia,Supportive Care,2026-03-09
+pt202600554,56.0,male,tuberculosis,antibiotics,2023-10-30
+PT202600052,28.0,Female,Irritable Bowel Syndrome,Dietary Management,2023-10-08
+PT202600888,53.0,Male,Rotator Cuff Injury,Physical Therapy,2025-10-07
+PT202600991,80.0,Female,Osteoporosis,Medication,2026-01-31
+PT202600023,54.0,Female,Insomnia,Medication,2026-07-10
+PT202600803,,Female,Malaria,Antimalarial,2026-02-22
+PT202600682,3.0,Male,Otitis Media,Antibiotics,2026-03-17
+PT202600361,58.0,Female,Fibromyalgia,Physical Therapy,2026-02-22
+ PT202600210 ,66.0, Female , Osteoporosis , Medication , 2025-11-06 
+ PT202600715 ,56.0, Female , Alzheimer's Disease , Medication , 2023-12-08 
+PT202600143,31.0,FEMALE,OBESITY,LIFESTYLE MANAGEMENT,2024-12-04
+PT202600051,38.0,Female,GERD,Medication,2026-03-31
+PT202600167,67.0,Male,Pulmonary Embolism,Medication,2024-04-18
+PT202600674,35.0,Female,Rheumatoid Arthritis,Medication,2024-02-20
+PT202600572,30.0,Male,Insomnia,Medication,2025-01-10
+PT202600082,57.0,Male,Glaucoma,Medication,2025-07-09
+PT202600404,23.0,Female,Thyroid Cancer,Surgery,2024-05-16
+PT202600322,87.0,Female,Measles,Supportive Care,2023-09-28
+PT202600968,45.0,Female,COPD,Medication,2024-11-26
+ PT202600975 ,67.0, Male , Burn Injury , Wound Care , 2024-12-24 
+PT202600432,48.0,Male,Measles,Supportive Care,2025-12-16
+ PT202600067 ,33.0, Female , Hypertension , Medication , 2025-02-12 
+PT202600335,48.0,Female,Psoriasis,Topical Therapy,2023-09-04
+PT202600396,5.0,MALE,LIVER CIRRHOSIS,MEDICATION,2024-04-09
+ PT202600884 ,59.0, Female , Acute Bronchitis , Medication , 2023-12-10 
+ PT202600290 ,46.0, Male , Hypoglycemia , IV Fluids , 2026-01-21 
+PT202600721,73.0,Female,Burn Injury,Wound Care,2026-02-01
+PT202600643,,Female,Peptic Ulcer,Medication,2024-05-13
+PT202600284,83.0,Female,Otitis Media,Antibiotics,2024-10-13
+PT202600509,6.0,Male,Sleep Apnea,CPAP Therapy,2026-02-10
+PT202600558,80.0,Female,HIV Infection,Antiretroviral Therapy,2025-12-14
+PT202600065,41.0,Female,Ectopic Pregnancy,Surgery,2025-03-06
+PT202600701,42.0,Female,Colon Cancer,Chemotherapy,2025-09-27
+PT202600265,69.0,Female,Rheumatoid Arthritis,Medication,2024-12-18
+PT202600456,60.0,FEMALE,COPD,MEDICATION,2024-08-27
+PT202600586,5.0,Female,Type 2 Diabetes,Medication,2024-03-21
+PT202600771,32.0,Male,Hyperthyroidism,Medication,2026-05-18
+pt202600021,30.0,female,gastritis,medication,2025-12-21
+PT202600814,,Female,Anemia,Medication,2025-12-25
+PT202600830,34.0,Female,Thyroid Cancer,Surgery,2024-12-06
+pt202600881,30.0,female,gallstones,surgery,2025-10-20
+ PT202600297 ,33.0, Male , Liver Cirrhosis , Medication , 2024-12-05 
+PT202600508,5.0,FEMALE,CHRONIC KIDNEY DISEASE,DIALYSIS,2024-10-07
+PT202600578,750.0,FEMALE,HIV INFECTION,ANTIRETROVIRAL THERAPY,2026-04-25
+ PT202600262 ,57.0, Male , Dementia , Supportive Care , 2024-03-05 
+PT202600450,,Female,Atrial Fibrillation,Medication,2026-04-25
+PT202600706,9.0,Female,Lyme Disease,Antibiotics,2025-10-05
+PT202600545,-95.0,Female,Measles,Supportive Care,2024-05-21
+PT202600490,2.0,Male,Pulmonary Embolism,Medication,2024-02-26
+PT202600901,35.0,Female,Allergic Rhinitis,Medication,2024-04-13
+ PT202600494 ,27.0, Male , Dengue Fever , Supportive Care , 2024-10-27 
+PT202600704,78.0,Female,Sleep Apnea,CPAP Therapy,2023-12-04
+PT202600998,77.0,Female,Lyme Disease,Antibiotics,2025-05-08
+PT202600189,79.0,Male,Atrial Fibrillation,Medication,2024-01-10
+PT202600252,76.0,Female,Iron Deficiency,Medication,2024-07-11
+pt202600072,31.0,male,ectopic pregnancy,surgery,2024-04-22
+ PT202600102 ,58.0, MALE , PULMONARY EMBOLISM , MEDICATION , 2025-03-31 
+PT202600443,23.0,Female,Insomnia,Medication,2025-11-03
+PT202600410,18.0,Female,Influenza,Antiviral,2026-01-09
+PT202600367,82.0,Male,Psoriasis,Topical Therapy,2024-11-22
+PT202600427,32.0,Male,Benign Prostatic Hyperplasia,Medication,2025-09-09
+ PT202600571 ,23.0, Male , Eczema , Topical Therapy , 2024-04-06 
+PT202600675,56.0,Female,Hypoglycemia,IV Fluids,2025-08-11
+PT202600261,52.0,Male,Prostate Cancer,Radiation,2024-02-09
+pt202600898,38.0,male,acne,topical therapy,2025-09-14
+PT202600331,59.0,Male,Acne,Topical Therapy,2026-05-20
+PT202600460,28.0,Female,Vitamin D Deficiency,Medication,2024-04-01
+PT202600540,54.0,Male,Tuberculosis,Antibiotics,2024-04-25
+PT202600385,460.0,Female,Epilepsy,Medication,2024-07-15
+ PT202600987 ,35.0, Male , Appendicitis , Surgery , 2024-08-02 
+PT202600366,61.0,Male,Peripheral Artery Disease,Medication,2026-06-01
+PT202600282,67.0,Female,Schizophrenia,Medication,2026-01-30
+PT202600875,53.0,Male,Liver Cirrhosis,Medication,2024-11-14
+PT202600565,38.0,Female,Ulcerative Colitis,Medication,2026-04-03
+PT202600971,24.0,Male,COPD,Medication,2024-07-24
+PT202600735,70.0,FEMALE,TONSILLITIS,ANTIBIOTICS,2026-07-16
+PT202600472,39.0,Female,COVID-19,Supportive Care,2026-06-30
+PT202600408,24.0,Female,Gastritis,Medication,2025-03-24
+PT202600208,72.0,Female,Malnutrition,Nutritional Support,2025-03-07
+PT202600807,84.0,Female,Coronary Artery Disease,Surgery,2023-09-26
+ PT202600219 ,55.0, Male , Chronic Kidney Disease , Dialysis , 2024-09-30 
+PT202600240,53.0,Male,Eczema,Topical Therapy,2026-02-18
+PT202600566,42.0,Female,HIV Infection,Antiretroviral Therapy,2025-08-23
+PT202600356,55.0,Female,Tension Headache,Medication,2024-04-16
+PT202600570,18.0,Female,Breast Cancer,Chemotherapy,2024-05-20
+pt202600193,100.0,female,insomnia,medication,2026-05-21
+ PT202600281 ,20.0, Male , Cellulitis , Antibiotics , 2026-04-08 
+PT202600192,18.0,FEMALE,PERIPHERAL ARTERY DISEASE,MEDICATION,2023-08-06
+pt202600413,95.0,male,rotator cuff injury,physical therapy,2026-04-03
+PT202600796,23.0,Male,COVID-19,Supportive Care,2023-08-24
+PT202600811,43.0,FEMALE,HYPERTENSION,MEDICATION,2024-06-28
+PT202600133,38.0,Male,Fractured Leg,Surgery,2025-02-19
+PT202600724,50.0,Male,Osteoporosis,Medication,2023-08-25
+PT202600436,2.0,Female,Vitamin D Deficiency,Medication,2024-01-10
+PT202600253,83.0,Male,Kidney Stones,Surgery,2024-03-07
+PT202600862,68.0,Male,Anxiety Disorder,Counseling,2024-11-23
+PT202600557,43.0,Male,Skin Cancer,Surgery,2024-01-09
+PT202600264,63.0,Male,COVID-19,Supportive Care,2025-06-10
+ PT202600071 ,27.0, Female , Osteoporosis , Medication , 2025-05-29 
+pt202600273,17.0,female,measles,supportive care,2025-05-06
+PT202600113,33.0,Female,Heart Failure,Medication,2025-07-26
+ PT202600328 ,36.0, Female , Gout , Medication , 2026-03-26 
+PT202600116,80.0,Male,Lung Cancer,Chemotherapy,2026-04-18
+PT202600324,48.0,Male,COVID-19,Supportive Care,2026-06-30
+PT202600080,17.0,Male,Pneumonia,Antibiotics,2025-02-05
+PT202600719,74.0,MALE,SCIATICA,PHYSICAL THERAPY,2023-10-31
+PT202600474,18.0,Male,Osteoarthritis,Physical Therapy,2025-03-17
+PT202600678,77.0,FEMALE,GOUT,MEDICATION,2026-05-28
+PT202600709,34.0,Female,Ectopic Pregnancy,Surgery,2025-02-20
+PT202600835,71.0,Female,Type 2 Diabetes,Medication,2024-02-07
+ PT202600762 ,8.0, Male , Sleep Apnea , CPAP Therapy , 2024-06-29 
+PT202600889,76.0,Male,Celiac Disease,Dietary Management,2023-11-08
+PT202600542,49.0,Male,Otitis Media,Antibiotics,2025-05-20
+PT202600681,14.0,Female,Fractured Arm,Surgery,2024-09-14
+PT202600526,57.0,Female,Hypothyroidism,Medication,2024-03-29
+ PT202600661 ,80.0, Female , Migraine , Medication , 2025-04-13 
+PT202600279,53.0,Male,COPD,Medication,2024-02-09
+PT202600487,50.0,MALE,HEART FAILURE,MEDICATION,2025-03-22
+PT202600702,,Male,Rotator Cuff Injury,Physical Therapy,2024-08-28
+PT202600003,3.0,Male,Acute Bronchitis,Medication,2026-06-09
+PT202600230,91.0,Male,Breast Cancer,Chemotherapy,2025-06-04
+PT202600512,15.0,Male,Psoriasis,Topical Therapy,2024-03-23
+PT202600023,54.0,Female,Insomnia,Medication,2026-07-10
+PT202600877,18.0,Male,Conjunctivitis,Medication,2025-05-06
+ pt202600925 ,60.0, male , gallstones , surgery , 2024-11-12 
+PT202600871,23.0,Female,Liver Cirrhosis,Medication,2026-04-13
+PT202600200,,Male,Psoriasis,Topical Therapy,2025-02-28
+ PT202600372 ,60.0, Male , ACL Tear , Surgery , 2025-03-25 
+PT202600927,35.0,Male,Irritable Bowel Syndrome,Dietary Management,2023-09-26
+pt202600789,53.0,female,back pain,physical therapy,2025-01-30
+PT202600438,4.0,Female,Meningitis,Antibiotics,2025-05-13
+ PT202600663 ,66.0, Female , Hypoglycemia , IV Fluids , 2025-05-10 
+PT202600066,19.0,FEMALE,INFLUENZA,ANTIVIRAL,2026-05-04
+ PT202600308 ,68.0, MALE , LYME DISEASE , ANTIBIOTICS , 2025-09-08 
+PT202600041,51.0,Male,Heat Stroke,Supportive Care,2026-01-16
+pt202600597,57.0,male,hepatitis c,antiviral,2024-05-22
+PT202600802,42.0,Male,Lymphoma,Chemotherapy,2025-05-03
+PT202600818,570.0,Female,Hypothyroidism,Medication,2025-08-05
+PT202600976,34.0,Female,Sinusitis,Antibiotics,2024-09-11
+PT202600755,28.0,Female,Measles,Supportive Care,2025-09-28
+PT202600524,41.0,Female,Pulmonary Embolism,Medication,2024-03-19
+PT202600874,40.0,Male,Back Pain,Physical Therapy,2026-03-13
+PT202600610,7.0,Female,Gout,Medication,2023-08-27
+PT202600274,67.0,Female,Back Pain,Physical Therapy,2025-12-12
+PT202600752,43.0,Male,Schizophrenia,Medication,2025-12-04
+ PT202600680 ,24.0, Male , Psoriasis , Topical Therapy , 2024-08-22 
+PT202600694,28.0,Male,Rheumatoid Arthritis,Medication,2023-11-01
+PT202600956,57.0,Male,Eczema,Topical Therapy,2025-05-05
+PT202600178,80.0,Female,Deep Vein Thrombosis,Medication,2024-12-13
+PT202600301,510.0,Male,Meningitis,Antibiotics,2025-04-03
+pt202600038,13.0,female,leukemia,chemotherapy,2026-03-10
+PT202600354,-48.0,Female,Hypoglycemia,IV Fluids,2024-07-08
+PT202600203,52.0,Female,Hyperthyroidism,Medication,2024-01-10
+PT202600707,,Male,Urinary Tract Infection,Antibiotics,2025-08-25
+PT202600237,-53.0,Female,Acne,Topical Therapy,2026-05-06
+PT202600150,22.0,Female,GERD,Medication,2026-02-09
+PT202600732,22.0,Female,Influenza,Antiviral,2025-05-21
+PT202600448,66.0,Female,Meningitis,Antibiotics,2024-03-27
+PT202600218,41.0,Female,Hearing Loss,Hearing Aid,2024-07-03
+PT202600730,47.0,Male,Hyperthyroidism,Medication,2025-02-19
+PT202600958,66.0,Female,Allergic Rhinitis,Medication,2024-05-18
+PT202600790,18.0,Male,Encephalitis,Supportive Care,2024-05-04
+PT202600660,9.0,Male,Pancreatitis,Supportive Care,2025-01-04
+PT202600488,30.0,Female,Gout,Medication,2026-05-30
+PT202600303,100.0,Female,Osteoporosis,Medication,2025-07-01
+PT202600994,25.0,Female,Thyroid Cancer,Surgery,2023-10-30
+PT202600989,59.0,Male,Malaria,Antimalarial,2024-01-10
+PT202600724,50.0,Male,Osteoporosis,Medication,2023-08-25
+PT202600997,780.0,Male,Alzheimer's Disease,Medication,2025-09-02
+PT202600389,75.0,Male,Fractured Leg,Surgery,2024-11-28
+PT202600479,2.0,Female,ACL Tear,Surgery,2025-04-16
+ PT202600500 ,84.0, Male , Malnutrition , Nutritional Support , 2024-10-03 
+PT202600423,23.0,Male,Fractured Leg,Surgery,2025-10-19
+PT202600388,63.0,Female,Chickenpox,Supportive Care,2025-10-20
+PT202600581,42.0,Male,Peripheral Artery Disease,Medication,2024-07-25
+PT202600391,76.0,Male,Tonsillitis,Antibiotics,2025-12-21
+PT202600816,57.0,Male,Hearing Loss,Hearing Aid,2023-10-16
+PT202600353,16.0,Female,Iron Deficiency,Medication,2025-04-05
+PT202600194,-23.0,Female,Food Poisoning,Supportive Care,2024-12-22
+ PT202600236 ,14.0, Male , Measles , Supportive Care , 2024-07-22 
+PT202600777,33.0,Male,Food Poisoning,Supportive Care,2025-12-31
+ PT202600900 ,32.0, Male , Vitamin D Deficiency , Medication , 2023-11-26 
+PT202600481,23.0,Female,Schizophrenia,Medication,2023-11-17
+PT202600056,71.0,Female,Fractured Arm,Surgery,2024-10-28
+PT202600117,29.0,Female,Depression,Counseling,2026-05-12
+ PT202600097 ,81.0, Male , Gallstones , Surgery , 2025-03-10 
+PT202600142,55.0,Male,Liver Cirrhosis,Medication,2023-08-24
+PT202600753,,Female,Tonsillitis,Antibiotics,2026-03-10
+ PT202600293 ,97.0, Male , Osteoporosis , Medication , 2026-02-10 
+PT202600587,,Male,Benign Prostatic Hyperplasia,Medication,2026-02-01
+PT202600604,50.0,Male,Meniscus Tear,Surgery,2025-09-24
+PT202600747,59.0,Female,Meningitis,Antibiotics,2023-12-02
+PT202600121,32.0,Female,Ulcerative Colitis,Medication,2025-09-01
+PT202600794,47.0,Female,Pancreatitis,Supportive Care,2025-11-08
+PT202600780,51.0,Male,Hepatitis B,Antiviral,2026-05-14
+PT202600611,73.0,Male,Chickenpox,Supportive Care,2025-11-16
+PT202600063,31.0,Female,Gastritis,Medication,2025-09-18
+PT202600710,67.0,MALE,FRACTURED ARM,SURGERY,2024-05-11
+PT202600454,34.0,FEMALE,LYMPHOMA,CHEMOTHERAPY,2023-08-31
+pt202600516,-46.0,male,food poisoning,supportive care,2024-03-04
+pt202600224,69.0,female,hyperthyroidism,medication,2026-01-12
+ PT202600222 ,56.0, Male , Acute Bronchitis , Medication , 2025-04-09 
+PT202600859,50.0,Male,Sleep Apnea,CPAP Therapy,2026-06-29
+PT202600466,25.0,Male,Back Pain,Physical Therapy,2025-07-09
+PT202600053,21.0,Male,Measles,Supportive Care,2025-07-18
+PT202600486,47.0,Male,Food Poisoning,Supportive Care,2024-05-12
+PT202600979,50.0,Male,Fibromyalgia,Physical Therapy,2024-02-03
+PT202600716,19.0,Male,Acute Bronchitis,Medication,2024-05-02
+PT202600156,13.0,Male,Malaria,Antimalarial,2023-12-14
+PT202600714,31.0,FEMALE,CHRONIC KIDNEY DISEASE,DIALYSIS,2024-08-28
+PT202600690,64.0,Female,Sciatica,Physical Therapy,2026-05-31
+PT202600249,18.0,Female,Endometriosis,Medication,2024-03-19
+PT202600442,97.0,Male,Schizophrenia,Medication,2024-06-20
+pt202600914,25.0,female,malnutrition,nutritional support,2024-03-02
+PT202600118,3.0,Male,Rotator Cuff Injury,Physical Therapy,2026-06-22
+PT202600844,36.0,Female,Measles,Supportive Care,2023-10-03
+PT202600733,38.0,Male,Iron Deficiency,Medication,2024-04-16
+PT202600292,23.0,Male,Back Pain,Physical Therapy,2024-08-16
+PT202600382,37.0,Male,Influenza,Antiviral,2024-12-19
+PT202600644,-4.0,Male,Acne,Topical Therapy,2025-08-11
+PT202600201,25.0,Female,Hearing Loss,Hearing Aid,2023-12-24
+PT202600769,70.0,Female,Anxiety Disorder,Counseling,2024-04-28
+PT202600973,63.0,Male,Urinary Tract Infection,Antibiotics,2025-08-10
+PT202600506,42.0,Male,Osteoporosis,Medication,2026-02-05
+pt202600822,19.0,female,vitamin d deficiency,medication,2023-09-18
+ PT202600860 ,59.0, Male , Sleep Apnea , CPAP Therapy , 2026-03-26 
+PT202600341,35.0,Female,Bipolar Disorder,Medication,2025-10-14
+PT202600155,30.0,Male,COPD,Medication,2025-08-12
+PT202600926,50.0,Female,Sepsis,Antibiotics,2025-12-02
+PT202600601,,FEMALE,BIPOLAR DISORDER,MEDICATION,2026-03-06
+PT202600784,31.0,Female,Stroke,Surgery,2025-04-16
+PT202600846,75.0,Male,Iron Deficiency,Medication,2024-12-09
+PT202600323,85.0,Male,Heat Stroke,Supportive Care,2023-12-14
+PT202600650,,Male,Vitamin D Deficiency,Medication,2024-01-01
+PT202600631,28.0,Female,Lymphoma,Chemotherapy,2025-10-15
+PT202600083,6.0,Male,Lung Cancer,Chemotherapy,2025-06-25
+PT202600628,6.0,Male,GERD,Medication,2024-08-23
+PT202600465,82.0,MALE,HYPERLIPIDEMIA,MEDICATION,2025-06-01
+PT202600595,40.0,Female,Skin Cancer,Surgery,2024-12-27
+PT202600436,2.0,Female,Vitamin D Deficiency,Medication,2024-01-10
+PT202600334,77.0,Male,Parkinson's Disease,Medication,2025-07-16
+ PT202600011 ,30.0, Female , Meniscus Tear , Surgery , 2026-01-08 
+PT202600471,71.0,Male,ACL Tear,Surgery,2024-04-07
+PT202600033,63.0,Male,Colon Cancer,Chemotherapy,2025-05-26
+PT202600619,66.0,Female,Gallstones,Surgery,2024-03-27
+PT202600944,49.0,Female,Benign Prostatic Hyperplasia,Medication,2025-03-22
+ PT202600383 ,53.0, Female , Stroke , Surgery , 2025-01-07 
+ PT202600653 ,, Male , Anemia , Medication , 2025-10-02 
+PT202600599,63.0,MALE,LYMPHOMA,CHEMOTHERAPY,2026-07-09
+PT202600969,61.0,MALE,LUNG CANCER,CHEMOTHERAPY,2026-01-12
+PT202600985,34.0,Male,Chronic Kidney Disease,Dialysis,2024-05-26
+PT202600379,7.0,Female,Influenza,Antiviral,2023-12-13
+PT202600090,38.0,Female,Sinusitis,Antibiotics,2025-08-20
+pt202600214,94.0,female,allergic rhinitis,medication,2024-09-08
+ PT202600902 ,33.0, Female , Asthma , Medication , 2025-09-07 
+PT202600134,63.0,FEMALE,SCIATICA,PHYSICAL THERAPY,2025-01-14
+ PT202600347 ,80.0, Female , Pneumonia , Antibiotics , 2025-12-04 
+PT202600677,43.0,Male,Insomnia,Medication,2026-07-30
+PT202600008,27.0,Female,Malnutrition,Nutritional Support,2025-11-20
+PT202600665,45.0,Female,Gallstones,Surgery,2024-07-29
+PT202600321,36.0,Female,Lymphoma,Chemotherapy,2026-02-08
+PT202600840,41.0,Male,Crohn's Disease,Medication,2023-12-21
+PT202600188,89.0,Female,Psoriasis,Topical Therapy,2024-09-22
+PT202600553,100.0,Male,Anxiety Disorder,Counseling,2024-06-07
+PT202600305,49.0,Female,Meniscus Tear,Surgery,2024-03-28
+PT202600032,23.0,Male,Meniscus Tear,Surgery,2025-08-29
+pt202600659,,male,depression,counseling,2025-01-26
+PT202600241,29.0,Male,Fractured Leg,Surgery,2024-10-06
+PT202600782,25.0,Female,Back Pain,Physical Therapy,2025-12-19
+ PT202600175 ,26.0, Female , Gout , Medication , 2025-03-30 
+PT202600246,34.0,Female,Endometriosis,Medication,2023-12-05
+PT202600057,33.0,Female,Lymphoma,Chemotherapy,2024-11-26
+PT202600817,28.0,FEMALE,HYPERTENSION,MEDICATION,2024-02-28
+PT202600806,27.0,Female,Chronic Kidney Disease,Dialysis,2026-08-02
+PT202600146,80.0,Male,Pulmonary Embolism,Medication,2026-07-08
+PT202600091,21.0,FEMALE,VARICOSE VEINS,SURGERY,2024-09-15
+PT202600393,83.0,Female,Peripheral Artery Disease,Medication,2026-04-19
+PT202600311,50.0,Female,Pneumonia,Antibiotics,2025-04-07
+PT202600360,44.0,Male,Urinary Tract Infection,Antibiotics,2024-10-11
+PT202600094,67.0,Male,Dehydration,IV Fluids,2025-06-30
+PT202600745,51.0,MALE,OSTEOARTHRITIS,PHYSICAL THERAPY,2026-05-22
+PT202600805,56.0,Female,Otitis Media,Antibiotics,2026-06-27
+pt202600377,80.0,male,psoriasis,topical therapy,2024-05-19
+PT202600244,39.0,Male,Glaucoma,Medication,2024-01-17
+PT202600883,62.0,Female,Cellulitis,Antibiotics,2025-05-24
+PT202600088,,Female,Dehydration,IV Fluids,2026-08-02
+PT202600215,14.0,Male,Hyperlipidemia,Medication,2025-04-27
+PT202600445,16.0,Female,Measles,Supportive Care,2026-06-17
+PT202600174,33.0,Female,Hepatitis C,Antiviral,2024-02-17
+PT202600426,25.0,Male,Hypothyroidism,Medication,2024-07-27
+PT202600831,66.0,Male,Hepatitis C,Antiviral,2024-01-19
+PT202600119,15.0,Male,Food Poisoning,Supportive Care,2025-12-11
+PT202600120,79.0,FEMALE,HIV INFECTION,ANTIRETROVIRAL THERAPY,2024-07-08
+PT202600988,79.0,Female,Fractured Leg,Surgery,2025-01-22
+PT202600001,24.0,Male,Pulmonary Embolism,Medication,2025-05-02
+PT202600395,72.0,Male,Peptic Ulcer,Medication,2025-12-20
+PT202600402,74.0,Female,Iron Deficiency,Medication,2025-06-04
+PT202600405,89.0,MALE,DEPRESSION,COUNSELING,2024-12-21
+PT202600664,77.0,Male,Sepsis,Antibiotics,2025-08-12
+PT202600959,790.0,Female,Ectopic Pregnancy,Surgery,2023-09-06
+PT202600163,84.0,Male,Glaucoma,Medication,2026-01-27
+PT202600115,77.0,Male,Sciatica,Physical Therapy,2024-03-22
+PT202600151,19.0,Female,Breast Cancer,Chemotherapy,2025-04-27
+PT202600633,48.0,Male,Alzheimer's Disease,Medication,2026-02-10
+PT202600913,67.0,Male,Cellulitis,Antibiotics,2025-11-09
+PT202600781,38.0,Female,Malaria,Antimalarial,2023-11-22
+PT202600369,7.0,MALE,BENIGN PROSTATIC HYPERPLASIA,MEDICATION,2023-12-25
+ PT202600544 ,54.0, Male , Bipolar Disorder , Medication , 2023-11-04 
+PT202600478,1.0,Female,Measles,Supportive Care,2026-04-25
+PT202600533,26.0,Male,GERD,Medication,2024-12-05
+PT202600626,54.0,Male,Celiac Disease,Dietary Management,2023-10-27
+PT202600513,29.0,Male,Rheumatoid Arthritis,Medication,2025-03-15
+PT202600636,45.0,Female,Lymphoma,Chemotherapy,2024-05-20
+PT202600073,72.0,Female,Food Poisoning,Supportive Care,2025-08-05
+PT202600259,45.0,Female,Crohn's Disease,Medication,2026-02-10
+PT202600625,43.0,Female,Type 2 Diabetes,Medication,2024-11-18
+PT202600908,41.0,Male,Food Poisoning,Supportive Care,2024-08-31
+PT202600136,40.0,Female,Eczema,Topical Therapy,2023-11-01
+PT202600617,65.0,Male,Leukemia,Chemotherapy,2026-07-08
+PT202600993,12.0,Female,Type 2 Diabetes,Medication,2024-08-28
+pt202600683,31.0,female,depression,counseling,2026-04-26
+PT202600593,14.0,Female,Atrial Fibrillation,Medication,2024-06-07
+PT202600854,38.0,Female,Hepatitis C,Antiviral,2024-03-17
+PT202600502,78.0,Male,Malaria,Antimalarial,2024-06-15
+PT202600539,36.0,Female,Celiac Disease,Dietary Management,2024-09-24
+PT202600703,62.0,MALE,VITAMIN D DEFICIENCY,MEDICATION,2026-03-31
+PT202600582,23.0,Female,Lung Cancer,Chemotherapy,2025-08-29
+PT202600344,20.0,Female,Malnutrition,Nutritional Support,2024-07-02
+PT202600057,33.0,Female,Lymphoma,Chemotherapy,2024-11-26
+PT202600670,24.0,Male,Vitamin D Deficiency,Medication,2024-10-09
+PT202600294,46.0,Female,Osteoporosis,Medication,2023-08-20
+PT202600365,23.0,Female,Pneumonia,Antibiotics,2025-02-06
+PT202600935,58.0,Female,Heat Stroke,Supportive Care,2025-08-20
+PT202600015,39.0,Female,Pulmonary Embolism,Medication,2026-04-10
+PT202600087,49.0,Female,Dementia,Supportive Care,2025-08-11
+ pt202600371 ,96.0, female , encephalitis , supportive care , 2025-11-08 
+PT202600166,42.0,Male,Peripheral Artery Disease,Medication,2024-02-22
+PT202600805,56.0,Female,Otitis Media,Antibiotics,2026-06-27
+PT202600336,78.0,Male,Prostate Cancer,Radiation,2025-07-29
+ PT202600060 ,76.0, Male , Tension Headache , Medication , 2024-02-17 
+PT202600355,82.0,Male,Sinusitis,Antibiotics,2026-02-07
+PT202600425,42.0,Female,Lymphoma,Chemotherapy,2024-11-22
+ PT202600293 ,97.0, Male , Osteoporosis , Medication , 2026-02-10 
+PT202600042,52.0,MALE,VARICOSE VEINS,SURGERY,2026-04-14
+PT202600330,66.0,Male,COVID-19,Supportive Care,2024-11-05
+PT202600615,48.0,MALE,PSORIASIS,TOPICAL THERAPY,2025-08-26
+PT202600430,63.0,Male,GERD,Medication,2023-12-12
+PT202600080,17.0,Male,Pneumonia,Antibiotics,2025-02-05
+PT202600029,18.0,Female,Asthma,Medication,2024-11-11
+PT202600255,44.0,Female,Pneumonia,Antibiotics,2024-08-14
+PT202600692,,MALE,CROHN'S DISEASE,MEDICATION,2025-07-09
+PT202600459,74.0,Female,Lymphoma,Chemotherapy,2025-10-11
+PT202600384,32.0,Male,Food Poisoning,Supportive Care,2026-01-16
+PT202600314,55.0,Female,Acute Bronchitis,Medication,2025-10-22
+PT202600085,81.0,Male,Meningitis,Antibiotics,2024-04-18
+PT202600575,47.0,Female,Pulmonary Embolism,Medication,2023-08-04
+ PT202600137 ,67.0, Male , Otitis Media , Antibiotics , 2024-04-26 
+PT202600112,85.0,Female,Appendicitis,Surgery,2026-06-08
+PT202600195,78.0,Female,Leukemia,Chemotherapy,2026-01-09
+PT202600179,51.0,Female,Acne,Topical Therapy,2023-12-09
+PT202600949,,Male,Parkinson's Disease,Medication,2025-08-02
+PT202600497,75.0,MALE,PCOS,MEDICATION,2025-10-20
+PT202600130,62.0,Male,Sinusitis,Antibiotics,2025-03-18
+PT202600338,52.0,Male,Osteoporosis,Medication,2024-02-05
+PT202600609,70.0,Male,Endometriosis,Medication,2025-10-25
+PT202600125,86.0,Male,Hypoglycemia,IV Fluids,2024-03-08
+PT202600196,,Female,Cataract,Surgery,2026-04-30
+PT202600227,47.0,Male,Ectopic Pregnancy,Surgery,2025-01-14
+PT202600269,83.0,Male,Stroke,Surgery,2024-04-26
+PT202600153,940.0,Female,Hyperthyroidism,Medication,2026-04-01
+ PT202600585 ,16.0, Female , Stroke , Surgery , 2024-02-03 
+PT202600104,67.0,Male,Fractured Arm,Surgery,2025-04-16
+PT202600594,95.0,Female,Depression,Counseling,2025-03-13
+PT202600915,27.0,Female,Chickenpox,Supportive Care,2024-03-07
+PT202600431,38.0,Female,Rotator Cuff Injury,Physical Therapy,2026-02-16
+PT202600228,99.0,Male,Liver Cirrhosis,Medication,2025-05-25
+PT202600980,-76.0,Female,Burn Injury,Wound Care,2023-09-01
+PT202600302,53.0,Male,Cataract,Surgery,2025-03-31
+ PT202600276 ,17.0, Male , Lymphoma , Chemotherapy , 2025-09-23 
+PT202600127,68.0,Male,Dementia,Supportive Care,2024-07-22
+PT202600406,20.0,Female,Lyme Disease,Antibiotics,2023-11-25
+pt202600684,51.0,female,sleep apnea,cpap therapy,2024-04-07
+PT202600953,76.0,Male,Breast Cancer,Chemotherapy,2025-12-27
+PT202600037,29.0,Female,Hyperthyroidism,Medication,2026-04-04
+ PT202600140 ,39.0, Male , Prostate Cancer , Radiation , 2025-07-04 
+PT202600304,61.0,Female,Schizophrenia,Medication,2023-12-31
+PT202600268,27.0,Male,Stroke,Surgery,2024-01-04
+PT202600534,,Male,Dementia,Supportive Care,2025-10-16
+PT202600546,18.0,Female,Hyperthyroidism,Medication,2025-08-14
+PT202600213,42.0,Female,Measles,Supportive Care,2025-02-22
+PT202600469,47.0,Male,Insomnia,Medication,2024-07-27
+ PT202600199 ,-22.0, Female , Ulcerative Colitis , Medication , 2025-03-27 
+PT202600673,50.0,Female,Schizophrenia,Medication,2024-09-12
+ PT202600528 ,76.0, Male , Chronic Kidney Disease , Dialysis , 2026-05-04 
+PT202600676,96.0,Male,Fibromyalgia,Physical Therapy,2025-08-08
+PT202600850,43.0,Male,Sleep Apnea,CPAP Therapy,2023-09-09
+PT202600242,94.0,MALE,INSOMNIA,MEDICATION,2024-03-04
+PT202600343,76.0,Male,Lymphoma,Chemotherapy,2026-05-28
+ PT202600550 ,19.0, Male , Obesity , Lifestyle Management , 2023-11-10 
+PT202600387,2.0,Female,COVID-19,Supportive Care,2023-12-06
+PT202600921,10.0,Male,Chickenpox,Supportive Care,2024-10-25
+PT202600207,74.0,Female,Malnutrition,Nutritional Support,2025-04-18
+pt202600296,38.0,male,bipolar disorder,medication,2023-11-11
+PT202600696,55.0,Male,Varicose Veins,Surgery,2026-06-11
+PT202600826,180.0,Female,Fibromyalgia,Physical Therapy,2024-03-31
+PT202600074,11.0,Female,Alzheimer's Disease,Medication,2024-04-11
+PT202600800,35.0,Female,Type 2 Diabetes,Medication,2023-12-15
+PT202600105,38.0,MALE,SLEEP APNEA,CPAP THERAPY,2024-04-20
+ PT202600741 ,17.0, Female , Allergic Rhinitis , Medication , 2025-01-12 
+PT202600951,71.0,Female,Pancreatitis,Supportive Care,2025-06-20
+PT202600897,79.0,Male,Cellulitis,Antibiotics,2026-02-26
+PT202600017,83.0,Female,Anemia,Medication,2024-10-27
+ PT202600440 ,87.0, Female , Dengue Fever , Supportive Care , 2023-12-10 
+PT202600092,72.0,Female,Coronary Artery Disease,Surgery,2025-04-29
+ PT202600089 ,52.0, Female , Rheumatoid Arthritis , Medication , 2024-10-12 
+PT202600451,77.0,Male,Breast Cancer,Chemotherapy,2025-05-15
+PT202600718,42.0,Female,Irritable Bowel Syndrome,Dietary Management,2026-06-22
+PT202600103,43.0,Male,Skin Cancer,Surgery,2024-09-14
+PT202600239,97.0,MALE,MIGRAINE,MEDICATION,2025-12-24
+PT202600776,31.0,Female,Rheumatoid Arthritis,Medication,2025-01-27
+PT202600247,,Male,Tension Headache,Medication,2026-01-17
+PT202600882,,Female,Mumps,Supportive Care,2026-06-25
+PT202600158,41.0,Female,Stroke,Surgery,2025-06-23
+PT202600480,25.0,Male,Tension Headache,Medication,2024-01-12
+PT202600646,33.0,Male,Atrial Fibrillation,Medication,2026-03-29
+PT202600906,63.0,Non-binary,Heart Failure,Medication,2023-11-20
+ PT202600880 ,44.0, Male , Otitis Media , Antibiotics , 2025-12-23 
+PT202600019,40.0,Female,Peptic Ulcer,Medication,2025-02-10
+PT202600758,36.0,Male,Back Pain,Physical Therapy,2026-04-06
+PT202600122,13.0,Female,Osteoporosis,Medication,2024-06-25
+PT202600984,12.0,Male,Malaria,Antimalarial,2026-02-13
+PT202600757,36.0,Female,Peptic Ulcer,Medication,2023-11-08
+PT202600275,47.0,MALE,MEASLES,SUPPORTIVE CARE,2025-10-04
+PT202600434,58.0,MALE,ULCERATIVE COLITIS,MEDICATION,2025-06-08
+PT202600961,45.0,Male,Insomnia,Medication,2025-02-17
+PT202600312,96.0,Male,Sleep Apnea,CPAP Therapy,2024-10-19
+PT202600813,37.0,MALE,CHRONIC KIDNEY DISEASE,DIALYSIS,2024-05-20
+PT202600895,39.0,Female,Chickenpox,Supportive Care,2024-08-10
+pt202600547,44.0,female,pcos,medication,2026-02-10
+PT202600182,81.0,Male,Sciatica,Physical Therapy,2026-07-28
+PT202600185,71.0,Female,Hearing Loss,Hearing Aid,2025-03-31
+PT202600407,59.0,Male,Anemia,Medication,2025-01-23
+PT202600720,39.0,Male,Gout,Medication,2024-02-07
+PT202600607,,Male,Osteoporosis,Medication,2026-02-07
+ PT202600693 ,, Male , Alzheimer's Disease , Medication , 2025-01-03 
+PT202600521,900.0,Female,Hyperthyroidism,Medication,2026-06-08
+PT202600381,50.0,Male,Encephalitis,Supportive Care,2024-05-04
+PT202600411,65.0,Female,Ectopic Pregnancy,Surgery,2025-09-13
+PT202600635,28.0,Male,Stroke,Surgery,2025-11-08
+PT202600370,34.0,Male,Hepatitis C,Antiviral,2024-10-18
+ PT202600867 ,69.0, Male , Malaria , Antimalarial , 2026-07-23 
+PT202600893,73.0,Female,Pulmonary Embolism,Medication,2025-08-11
+PT202600808,540.0,Female,Tuberculosis,Antibiotics,2024-07-19
+PT202600079,50.0,FEMALE,DEPRESSION,COUNSELING,2024-09-23
+PT202600574,30.0,Female,Fractured Leg,Surgery,2024-01-07
+PT202600309,57.0,Male,Prostate Cancer,Radiation,2024-02-19
+PT202600638,,Male,Leukemia,Chemotherapy,2025-12-22
+PT202600608,22.0,Female,Glaucoma,Medication,2024-11-07
+PT202600869,47.0,Male,Osteoporosis,Medication,2023-09-18
+PT202600069,24.0,Female,Kidney Stones,Surgery,2026-05-21
+PT202600891,,Male,Chickenpox,Supportive Care,2024-01-14
+PT202600991,80.0,Female,Osteoporosis,Medication,2026-01-31
+PT202600417,,Female,Acute Bronchitis,Medication,2024-09-15
+PT202600797,83.0,Male,Meniscus Tear,Surgery,2024-09-09
+PT202600562,66.0,Male,Rheumatoid Arthritis,Medication,2024-08-19
+ pt202600068 ,82.0, female , crohn's disease , medication , 2026-07-14 
+PT202600537,130.0,Female,Fractured Arm,Surgery,2025-12-10
+PT202600078,29.0,Female,Parkinson's Disease,Medication,2025-01-08
+PT202600106,51.0,Male,Back Pain,Physical Therapy,2024-03-25
+PT202600996,25.0,FEMALE,OBESITY,LIFESTYLE MANAGEMENT,2025-07-12
+PT202600837,37.0,Male,Burn Injury,Wound Care,2025-08-04
+PT202600639,20.0,MALE,GERD,MEDICATION,2024-04-22
+PT202600560,66.0,Female,Dengue Fever,Supportive Care,2024-02-11
+PT202600815,62.0,Male,Rotator Cuff Injury,Physical Therapy,2024-01-23
+PT202600691,70.0,Female,Glaucoma,Medication,2024-02-25
+PT202600930,-78.0,MALE,TONSILLITIS,ANTIBIOTICS,2025-02-10
+PT202600737,76.0,Male,Conjunctivitis,Medication,2025-05-13
+PT202600979,50.0,Male,Fibromyalgia,Physical Therapy,2024-02-03
+PT202600736,44.0,Female,Iron Deficiency,Medication,2025-01-16
+PT202600834,45.0,Female,Insomnia,Medication,2026-04-14
+PT202600491,83.0,Female,Deep Vein Thrombosis,Medication,2026-01-19
+PT202600804,61.0,Male,Hearing Loss,Hearing Aid,2023-10-17
+PT202600904,15.0,Female,Migraine,Medication,2024-04-24
+PT202600606,18.0,Male,Vitamin D Deficiency,Medication,2026-03-20
+PT202600364,63.0,Male,Ulcerative Colitis,Medication,2026-05-10
+PT202600070,34.0,Male,Schizophrenia,Medication,2026-05-09
+ PT202600549 ,34.0, Female , Pancreatitis , Supportive Care , 2024-03-29 
+PT202600161,24.0,Male,Cataract,Surgery,2024-04-30
+PT202600012,-48.0,Male,Insomnia,Medication,2024-08-05
+PT202600145,28.0,Female,Appendicitis,Surgery,2025-11-17
+PT202600518,500.0,Female,Allergic Rhinitis,Medication,2024-12-14
+PT202600428,44.0,Female,Parkinson's Disease,Medication,2024-12-06
+pt202600640,38.0,male,urinary tract infection,antibiotics,2023-12-28
+PT202600177,32.0,Male,Coronary Artery Disease,Surgery,2025-12-05
+PT202600441,36.0,Female,Acute Bronchitis,Medication,2024-03-25
+ PT202600522 ,38.0, Male , Encephalitis , Supportive Care , 2024-12-14 
+PT202600933,80.0,Male,Burn Injury,Wound Care,2025-06-15
+PT202600258,49.0,Male,Irritable Bowel Syndrome,Dietary Management,2024-09-03
+PT202600689,82.0,Female,Crohn's Disease,Medication,2026-01-24
+pt202600232,65.0,male,heat stroke,supportive care,2025-10-10
+ PT202600211 ,75.0, Female , Coronary Artery Disease , Surgery , 2025-08-08 
+pt202600641,67.0,male,colon cancer,chemotherapy,2024-11-17
+PT202600144,44.0,Male,Leukemia,Chemotherapy,2023-08-05
+ PT202600754 ,81.0, Male , Tonsillitis , Antibiotics , 2024-06-12 
+PT202600520,50.0,Male,Fractured Leg,Surgery,2025-06-19
+PT202600349,80.0,Male,Benign Prostatic Hyperplasia,Medication,2025-10-29
+PT202600299,64.0,Male,Acute Bronchitis,Medication,2024-06-22
+PT202600823,82.0,FEMALE,RHEUMATOID ARTHRITIS,MEDICATION,2025-05-14
+PT202600767,63.0,Female,Hearing Loss,Hearing Aid,2024-02-26
+PT202600429,39.0,Female,Schizophrenia,Medication,2023-11-27
+PT202600613,75.0,Female,Meniscus Tear,Surgery,2025-01-22
+PT202600996,25.0,FEMALE,OBESITY,LIFESTYLE MANAGEMENT,2025-07-12
+PT202600439,19.0,Male,Hypothyroidism,Medication,2026-03-25
+PT202600009,17.0,Female,Insomnia,Medication,2024-07-23
+PT202600157,4.0,Female,Osteoarthritis,Physical Therapy,2024-01-16
+PT202600540,54.0,Male,Tuberculosis,Antibiotics,2024-04-25
+PT202600507,60.0,Female,Pancreatitis,Supportive Care,2024-04-19
+ PT202600437 ,7.0, Female , HIV Infection , Antiretroviral Therapy , 2024-11-09 
+PT202600267,,Female,Appendicitis,Surgery,2024-08-07
+ PT202600827 ,82.0, Male , PCOS , Medication , 2024-03-20 
+PT202600462,53.0,Female,Back Pain,Physical Therapy,2026-01-25
+PT202600577,43.0,Male,Prostate Cancer,Radiation,2025-11-08
+PT202600339,47.0,Female,Depression,Counseling,2024-02-24
+PT202600256,,Female,Hypertension,Medication,2024-05-04
+pt202600861,66.0,female,rotator cuff injury,physical therapy,2026-03-07
+PT202600911,34.0,FEMALE,ECTOPIC PREGNANCY,SURGERY,2025-08-04
+PT202600666,11.0,Male,Hyperthyroidism,Medication,2025-10-15
+PT202600561,52.0,Male,Dengue Fever,Supportive Care,2025-03-14
+PT202600209,69.0,Female,PCOS,Medication,2026-05-14
+PT202600288,64.0,Male,Cataract,Surgery,2024-06-30
+PT202600002,82.0,Male,Gastritis,Medication,2024-03-21
+PT202600342,53.0,Male,Malnutrition,Nutritional Support,2026-03-18
+PT202600270,43.0,Male,Fibromyalgia,Physical Therapy,2026-06-21
+PT202600266,20.0,Female,Fractured Leg,Surgery,2025-08-08
+PT202600872,82.0,Male,Rotator Cuff Injury,Physical Therapy,2026-03-06
+PT202600879,46.0,Female,Gastritis,Medication,2023-12-29
+PT202600096,31.0,Female,Peripheral Artery Disease,Medication,2025-05-11
+PT202600012,-48.0,Male,Insomnia,Medication,2024-08-05
+PT202600043,31.0,Male,PCOS,Medication,2024-09-07
+ PT202600860 ,59.0, Male , Sleep Apnea , CPAP Therapy , 2026-03-26 
+PT202600399,49.0,Male,Varicose Veins,Surgery,2025-08-13
+PT202600894,48.0,Female,Insomnia,Medication,2026-02-24
+PT202600629,65.0,Female,Pulmonary Embolism,Medication,2026-07-31
+PT202600046,82.0,Male,Cataract,Surgery,2026-07-03
+PT202600162,56.0,Male,Prostate Cancer,Radiation,2026-05-13
+PT202600728,32.0,Female,Epilepsy,Medication,2025-03-25
+PT202600630,44.0,Male,ACL Tear,Surgery,2023-08-13
+PT202600289,46.0,Female,Thyroid Cancer,Surgery,2026-04-17
+ pt202600590 ,25.0, female , tension headache , medication , 2025-08-31 
+PT202600957,28.0,Female,Rotator Cuff Injury,Physical Therapy,2024-03-19
+PT202600151,19.0,Female,Breast Cancer,Chemotherapy,2025-04-27
+PT202600576,52.0,Female,Epilepsy,Medication,2023-10-24
+PT202600851,57.0,Male,Meniscus Tear,Surgery,2026-05-05
+PT202600316,34.0,Female,Asthma,Medication,2023-08-18
+PT202600954,80.0,Female,Urinary Tract Infection,Antibiotics,2026-05-08
+PT202600231,39.0,Male,Hyperthyroidism,Medication,2025-10-04
+PT202600810,,Male,Lyme Disease,Antibiotics,2025-05-05
+PT202600699,490.0,Male,Coronary Artery Disease,Surgery,2024-06-12
+PT202600886,57.0,MALE,GASTRITIS,MEDICATION,2024-07-18
+PT202600712,62.0,Female,Heat Stroke,Supportive Care,2024-03-26
+ PT202600077 ,39.0, Male , Depression , Counseling , 2025-07-03 
+PT202600634,15.0,Female,Hypothyroidism,Medication,2024-05-17
+ PT202600523 ,19.0, Female , Benign Prostatic Hyperplasia , Medication , 2025-10-21 
+PT202600248,,Female,Irritable Bowel Syndrome,Dietary Management,2024-09-26
+PT202600820,78.0,Female,Cellulitis,Antibiotics,2025-03-12
+PT202600825,36.0,Female,Fibromyalgia,Physical Therapy,2024-10-11
+PT202600477,21.0,Male,Ulcerative Colitis,Medication,2026-04-04
+PT202600876,61.0,Female,Benign Prostatic Hyperplasia,Medication,2024-10-24
+PT202600671,9.0,Female,Migraine,Medication,2025-10-16
+PT202600086,,Female,Fractured Leg,Surgery,2025-07-06
+PT202600470,79.0,Male,Acne,Topical Therapy,2023-12-15
+PT202600226,40.0,Female,Anemia,Medication,2026-01-11
+PT202600889,76.0,Male,Celiac Disease,Dietary Management,2023-11-08
+PT202600775,34.0,Male,Malaria,Antimalarial,2026-07-14
+PT202600332,43.0,MALE,ROTATOR CUFF INJURY,PHYSICAL THERAPY,2026-04-27
+PT202600234,12.0,Female,Appendicitis,Surgery,2024-10-08
+PT202600589,33.0,Female,Gastritis,Medication,2025-10-14
+PT202600476,56.0,Male,Meningitis,Antibiotics,2024-08-11
+ PT202600974 ,45.0, Female , Burn Injury , Wound Care , 2023-11-08 
+PT202600934,81.0,Male,Varicose Veins,Surgery,2026-05-26
+PT202600600,69.0,Male,Bipolar Disorder,Medication,2024-03-24
+PT202600422,50.0,Female,Gallstones,Surgery,2023-09-12
+ pt202600688 ,, male , colon cancer , chemotherapy , 2024-06-25 
+PT202600183,62.0,Female,Thyroid Cancer,Surgery,2023-11-04
+ PT202600618 ,5.0, Male , Breast Cancer , Chemotherapy , 2025-09-29 
+PT202600333,32.0,Female,Peripheral Artery Disease,Medication,2024-02-20
+PT202600439,19.0,Male,Hypothyroidism,Medication,2026-03-25
+PT202600050,60.0,FEMALE,THYROID CANCER,SURGERY,2023-11-10
+PT202600204,49.0,Female,Rheumatoid Arthritis,Medication,2025-12-27
+PT202600006,42.0,Male,Gout,Medication,2024-09-12
+PT202600530,25.0,Male,Hypoglycemia,IV Fluids,2025-05-05
+PT202600235,13.0,Male,Asthma,Medication,2024-03-23
+PT202600487,50.0,MALE,HEART FAILURE,MEDICATION,2025-03-22
+PT202600970,-16.0,Female,Benign Prostatic Hyperplasia,Medication,2023-12-01
+PT202600498,87.0,Female,Hypoglycemia,IV Fluids,2024-08-24
+PT202600885,76.0,Male,Peripheral Artery Disease,Medication,2024-12-15
+PT202600964,73.0,Male,Bipolar Disorder,Medication,2025-11-07
+PT202600107,83.0,Female,Sleep Apnea,CPAP Therapy,2026-06-23
+PT202600444,68.0,Male,Peripheral Artery Disease,Medication,2024-05-20
+PT202600489,49.0,Female,Coronary Artery Disease,Surgery,2026-04-10
+pt202600647,89.0,male,burn injury,wound care,2024-05-04
+PT202600013,29.0,Female,Hepatitis C,Antiviral,2025-08-17
+PT202600739,21.0,Non-binary,Hypothyroidism,Medication,2024-06-27
+pt202600727,48.0,female,fibromyalgia,physical therapy,2023-10-03
+PT202600191,41.0,Male,Stroke,Surgery,2024-05-10
+PT202600044,72.0,Male,Hyperlipidemia,Medication,2024-01-27
+PT202600833,43.0,Female,Lymphoma,Chemotherapy,2026-04-28
+PT202600283,49.0,Male,Dehydration,IV Fluids,2026-05-10
+PT202600030,9.0,Female,Lymphoma,Chemotherapy,2026-02-08
+PT202600170,54.0,Male,ACL Tear,Surgery,2025-03-04
+PT202600181,,Male,Irritable Bowel Syndrome,Dietary Management,2024-04-05
+PT202600101,79.0,Male,Irritable Bowel Syndrome,Dietary Management,2025-03-14
+pt202600198,51.0,female,peptic ulcer,medication,2025-07-30
+PT202600496,61.0,Male,Stroke,Surgery,2024-05-28
+PT202600722,-51.0,FEMALE,LIVER CIRRHOSIS,MEDICATION,2023-09-10
+PT202600648,30.0,FEMALE,SCHIZOPHRENIA,MEDICATION,2025-02-18
+PT202600045,42.0,Male,Gastritis,Medication,2026-03-01
+PT202600910,,Female,Appendicitis,Surgery,2023-10-05
+PT202600711,42.0,Female,Malaria,Antimalarial,2026-07-08
+PT202600374,49.0,Female,Influenza,Antiviral,2024-03-29
+ pt202600679 ,64.0, male , pancreatitis , supportive care , 2026-01-01 
+PT202600018,50.0,FEMALE,ANEMIA,MEDICATION,2024-01-06
+PT202600649,1.0,Male,Stroke,Surgery,2024-02-06
+PT202600798,,Male,Chickenpox,Supportive Care,2025-03-11
+PT202600848,53.0,Male,Kidney Stones,Surgery,2025-03-21
+PT202600461,49.0,Male,Tuberculosis,Antibiotics,2025-06-12
+PT202600909,290.0,Male,Hearing Loss,Hearing Aid,2024-06-04
+PT202600414,22.0,Male,Meniscus Tear,Surgery,2026-05-18
+PT202600132,49.0,Male,HIV Infection,Antiretroviral Therapy,2023-10-25
+ PT202600040 ,83.0, Female , Meningitis , Antibiotics , 2025-03-23 
+PT202600435,30.0,Female,Lyme Disease,Antibiotics,2024-02-02
+PT202600216,50.0,Female,PCOS,Medication,2024-07-14
+PT202600556,12.0,Male,HIV Infection,Antiretroviral Therapy,2026-05-28
+PT202600567,94.0,Male,Fractured Leg,Surgery,2025-02-01
+PT202600763,,Male,Type 2 Diabetes,Medication,2026-07-25
+PT202600475,46.0,Male,Psoriasis,Topical Therapy,2023-11-06
+PT202600457,,Male,Deep Vein Thrombosis,Medication,2024-04-02
+ PT202600812 ,15.0, Male , Gout , Medication , 2024-04-16 
+PT202600261,52.0,Male,Prostate Cancer,Radiation,2024-02-09
+PT202600817,28.0,FEMALE,HYPERTENSION,MEDICATION,2024-02-28
+PT202600036,29.0,MALE,URINARY TRACT INFECTION,ANTIBIOTICS,2025-04-18
+PT202600828,1.0,Male,Vitamin D Deficiency,Medication,2025-10-09
+PT202600912,84.0,Male,Tonsillitis,Antibiotics,2023-08-10
+PT202600310,72.0,Female,Coronary Artery Disease,Surgery,2024-08-17
+PT202600277,67.0,Male,ACL Tear,Surgery,2023-10-26
+ PT202600637 ,750.0, Male , Gout , Medication , 2025-01-23 
+PT202600655,60.0,Male,Psoriasis,Topical Therapy,2026-02-04
+PT202600623,87.0,Female,COVID-19,Supportive Care,2025-01-01
+PT202600836,76.0,Female,Iron Deficiency,Medication,2025-06-26
+PT202600845,59.0,Male,Crohn's Disease,Medication,2024-08-17
+PT202600394,58.0,Female,Hypothyroidism,Medication,2024-06-15
+PT202600056,71.0,Female,Fractured Arm,Surgery,2024-10-28
+ PT202600108 ,55.0, Male , ACL Tear , Surgery , 2024-08-12 
+PT202600208,72.0,Female,Malnutrition,Nutritional Support,2025-03-07
+PT202600525,53.0,Non-binary,Hypoglycemia,IV Fluids,2023-11-25
+PT202600785,94.0,Male,Hearing Loss,Hearing Aid,2026-04-22
+PT202600048,50.0,Female,Allergic Rhinitis,Medication,2025-08-30
+pt202600955,45.0,male,allergic rhinitis,medication,2025-01-17
+PT202600204,49.0,Female,Rheumatoid Arthritis,Medication,2025-12-27
+ PT202600999 ,23.0, Male , Colon Cancer , Chemotherapy , 2025-01-23 
+PT202600632,27.0,Female,Lyme Disease,Antibiotics,2023-09-03
+PT202600022,52.0,Female,GERD,Medication,2024-06-05
+PT202600403,45.0,Male,Benign Prostatic Hyperplasia,Medication,2025-01-19
+PT202600947,45.0,Male,PCOS,Medication,2024-08-09
+PT202600084,46.0,Female,Bipolar Disorder,Medication,2025-11-20
+PT202600131,53.0,Male,Coronary Artery Disease,Surgery,2023-12-25
+PT202600416,70.0,Female,Epilepsy,Medication,2024-12-18
+PT202600896,55.0,Female,Depression,Counseling,2026-07-20
+PT202600978,16.0,Male,Heart Failure,Medication,2024-12-14
+PT202600842,10.0,Female,Obesity,Lifestyle Management,2024-11-24
+ PT202600742 ,44.0, Male , Colon Cancer , Chemotherapy , 2023-09-08 
+PT202600698,50.0,Male,Kidney Stones,Surgery,2025-02-06
+pt202600287,27.0,male,cellulitis,antibiotics,2024-02-18
+PT202600124,44.0,Female,Chronic Kidney Disease,Dialysis,2025-11-28
+PT202600034,71.0,Female,Dengue Fever,Supportive Care,2024-05-07
+ PT202600788 ,65.0, Female , ACL Tear , Surgery , 2025-08-18 
+PT202600517,89.0,Male,Peripheral Artery Disease,Medication,2025-06-17
+PT202600924,38.0,Male,Ectopic Pregnancy,Surgery,2023-11-18
+PT202600020,62.0,Male,Irritable Bowel Syndrome,Dietary Management,2025-05-10
+PT202601000,,Female,Thyroid Cancer,Surgery,2024-04-09
+PT202600220,29.0,Female,Dehydration,IV Fluids,2023-12-26
+PT202600892,10.0,Male,COVID-19,Supportive Care,2023-08-31
+PT202600580,52.0,Male,Cataract,Surgery,2025-11-05
+PT202600482,25.0,Female,Varicose Veins,Surgery,2024-04-12
+PT202600932,58.0,Male,Parkinson's Disease,Medication,2026-04-07
+PT202600357,18.0,Female,Sepsis,Antibiotics,2024-01-24
+PT202600662,23.0,Male,Crohn's Disease,Medication,2023-08-06
+PT202600225,42.0,Male,Eczema,Topical Therapy,2024-07-05
+PT202600760,80.0,Female,Sepsis,Antibiotics,2026-02-03
+PT202600093,26.0,Male,Vitamin D Deficiency,Medication,2023-12-03
+PT202600152,53.0,Female,Burn Injury,Wound Care,2024-12-02
+PT202600775,34.0,Male,Malaria,Antimalarial,2026-07-14
+PT202600318,64.0,Male,Influenza,Antiviral,2025-12-18
+PT202600449,65.0,Male,Dehydration,IV Fluids,2026-03-18
+PT202600804,61.0,Male,Hearing Loss,Hearing Aid,2023-10-17
+PT202600746,61.0,Female,Hypothyroidism,Medication,2024-08-30
+ PT202600523 ,19.0, Female , Benign Prostatic Hyperplasia , Medication , 2025-10-21 
+PT202600280,-42.0,Female,COPD,Medication,2024-08-12
+PT202600584,31.0,Male,Conjunctivitis,Medication,2023-11-30
+ PT202600765 ,19.0, Female , Osteoporosis , Medication , 2024-11-14 
+ PT202600605 ,14.0, Female , Skin Cancer , Surgery , 2025-06-12 
+PT202600274,67.0,Female,Back Pain,Physical Therapy,2025-12-12
+PT202600350,53.0,Non-binary,Stroke,Surgery,2024-10-17
+PT202600928,82.0,Female,Parkinson's Disease,Medication,2026-04-18
+PT202600375,90.0,FEMALE,BREAST CANCER,CHEMOTHERAPY,2024-10-31
+PT202600401,40.0,Male,Dehydration,IV Fluids,2024-11-29
+PT202600705,80.0,Male,Sepsis,Antibiotics,2024-05-16
+PT202600258,49.0,Male,Irritable Bowel Syndrome,Dietary Management,2024-09-03
+PT202600945,54.0,Female,Rotator Cuff Injury,Physical Therapy,2026-06-07
+PT202600495,89.0,FEMALE,ASTHMA,MEDICATION,2024-05-09
+PT202600773,88.0,Female,Obesity,Lifestyle Management,2026-06-23
+PT202600551,36.0,Female,Pulmonary Embolism,Medication,2023-11-04
+PT202600202,35.0,Male,Thyroid Cancer,Surgery,2024-08-25
+ PT202600313 ,75.0, Female , Atrial Fibrillation , Medication , 2025-10-25 
+PT202600291,43.0,Male,Tuberculosis,Antibiotics,2025-09-29
+PT202600764,,Female,COPD,Medication,2024-08-27
+PT202600950,38.0,Female,Tonsillitis,Antibiotics,2025-01-28
+PT202600184,55.0,Male,GERD,Medication,2024-06-21
+PT202600830,34.0,Female,Thyroid Cancer,Surgery,2024-12-06
+PT202600251,38.0,Male,Chronic Kidney Disease,Dialysis,2023-11-19
+PT202600824,43.0,Female,Hepatitis B,Antiviral,2025-11-04
+PT202600941,83.0,Male,Hearing Loss,Hearing Aid,2025-08-09
+PT202600392,26.0,Female,Dementia,Supportive Care,2025-02-05
+PT202600905,85.0,Female,Obesity,Lifestyle Management,2024-12-30
+PT202600731,67.0,Male,Irritable Bowel Syndrome,Dietary Management,2024-06-02
+PT202600555,53.0,Male,Dementia,Supportive Care,2026-02-14
+PT202600367,82.0,Male,Psoriasis,Topical Therapy,2024-11-22
+PT202600346,42.0,MALE,EPILEPSY,MEDICATION,2025-12-13
+PT202600536,31.0,Male,Allergic Rhinitis,Medication,2024-01-19
+PT202600920,25.0,Female,Hypertension,Medication,2025-12-04
+PT202600212,21.0,Female,Hepatitis B,Antiviral,2024-07-14
+PT202600503,74.0,FEMALE,HEART FAILURE,MEDICATION,2026-03-05
+PT202600538,68.0,FEMALE,ASTHMA,MEDICATION,2025-08-31
+PT202600176,21.0,Male,Fibromyalgia,Physical Therapy,2024-04-19
